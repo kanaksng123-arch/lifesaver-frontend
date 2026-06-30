@@ -1,16 +1,33 @@
-# React + Vite
+# Last-Minute Life Saver — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React app for the Last-Minute Life Saver project — built to help people stop missing deadlines by actually planning their day instead of just nagging them with reminders.
 
-Currently, two official plugins are available:
+Live: https://lifesaver-frontend-gamma.vercel.app
+Backend repo: https://github.com/kanaksng123-arch/lifesaver
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What's in it
 
-## React Compiler
+- Login/register
+- Dashboard with an AI assistant panel (prioritize tasks, "what should I do right now", build a day plan — all powered by Gemini through the backend)
+- Task manager with urgency badges that update based on how close the deadline is
+- Habit tracker with streaks
+- Analytics page with charts for completion rate and category breakdown
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the Oxlint configuration
+React (Vite), React Router, Axios, Recharts, React Hot Toast. No CSS framework — custom dark theme styled inline.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Running it locally
+
+```bash
+git clone https://github.com/kanaksng123-arch/lifesaver-frontend.git
+cd lifesaver-frontend
+npm install
+npm run dev
+```
+
+Opens on `localhost:5173`. By default it points to the live backend — change the `baseURL` in `src/api/axios.js` to `http://localhost:8080` if you're running the backend locally too.
+
+## Author
+
+Kanak Singh — B.Tech EEE, BPIT (GGSIPU)
