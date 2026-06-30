@@ -3,6 +3,7 @@
 React app for the Last-Minute Life Saver project — built to help people stop missing deadlines by actually planning their day instead of just nagging them with reminders.
 
 Live: https://lifesaver-frontend-gamma.vercel.app
+
 Backend repo: https://github.com/kanaksng123-arch/lifesaver
 
 ## What's in it
