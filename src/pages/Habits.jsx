@@ -30,7 +30,7 @@ export default function Habits() {
     const checkIn = async (id) => {
         try {
             await api.patch(`/api/habits/${id}/checkin`);
-            toast.success('Checked in! 🔥');
+            toast.success('Checked in! ');
             fetchHabits();
         } catch (err) {
             toast.error(err.response?.data?.message || 'Already checked in today');
@@ -55,7 +55,7 @@ export default function Habits() {
         <div style={styles.page}>
             <div style={styles.container}>
                 <div style={styles.header}>
-                    <h1 style={styles.title}>🔥 Habits</h1>
+                    <h1 style={styles.title}> Habits</h1>
                     <button style={styles.addBtn} onClick={() => setShowForm(!showForm)}>
                         {showForm ? 'Cancel' : '+ New Habit'}
                     </button>
@@ -94,7 +94,7 @@ export default function Habits() {
                                 <div style={styles.habitLeft}>
                                     <div style={styles.habitTitle}>{habit.title}</div>
                                     <div style={styles.habitMeta}>
-                                        <span style={styles.streak}>🔥 {habit.currentStreak} day streak</span>
+                                        <span style={styles.streak}> {habit.currentStreak} day streak</span>
                                         <span style={styles.metaText}>Best: {habit.longestStreak} days</span>
                                         <span style={styles.metaText}>{habit.frequency}</span>
                                     </div>
@@ -104,9 +104,9 @@ export default function Habits() {
                                         style={{ ...styles.checkBtn, ...(doneToday ? styles.checkedBtn : {}) }}
                                         onClick={() => checkIn(habit.id)}
                                         disabled={doneToday}>
-                                        {doneToday ? '✅ Done' : 'Check in'}
+                                        {doneToday ? ' Done' : 'Check in'}
                                     </button>
-                                    <button style={styles.deleteBtn} onClick={() => deleteHabit(habit.id)}>🗑</button>
+                                    <button style={styles.deleteBtn} onClick={() => deleteHabit(habit.id)}></button>
                                 </div>
                             </div>
                         );
