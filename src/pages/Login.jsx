@@ -28,7 +28,7 @@ export default function Login() {
     return (
         <div style={styles.container}>
             <div style={styles.card}>
-                <div style={styles.logo}>⚡ Life Saver</div>
+                <div style={styles.logo}> Life Saver</div>
                 <h2 style={styles.title}>Welcome back</h2>
                 <p style={styles.subtitle}>Sign in to your account</p>
 
