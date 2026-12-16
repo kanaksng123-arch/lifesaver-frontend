@@ -14,10 +14,10 @@ export default function Navbar() {
     };
 
     const navItems = [
-        { path: '/', label: '⚡ Dashboard' },
-        { path: '/tasks', label: '✅ Tasks' },
-        { path: '/habits', label: '🔥 Habits' },
-        { path: '/analytics', label: '📊 Analytics' },
+        { path: '/', label: ' Dashboard' },
+        { path: '/tasks', label: ' Tasks' },
+        { path: '/habits', label: ' Habits' },
+        { path: '/analytics', label: ' Analytics' },
     ];
 
     return (
