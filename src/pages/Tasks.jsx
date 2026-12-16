@@ -167,7 +167,7 @@ export default function Tasks() {
                                 </div>
                                 <div style={styles.actions}>
                                     <button style={styles.iconBtn} onClick={() => toggleDone(task.id)} title={task.done ? 'Undo' : 'Done'}>
-                                        {task.done ? '↩' : '✓'}
+                                        {task.done ? 'Undo' : 'Done'}
                                     </button>
                                     <button style={{ ...styles.iconBtn, color: '#ef4444' }} onClick={() => deleteTask(task.id)} title="Delete">
                                         
