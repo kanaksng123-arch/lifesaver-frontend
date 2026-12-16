@@ -40,7 +40,7 @@ export default function Analytics() {
     return (
         <div style={styles.page}>
             <div style={styles.container}>
-                <h1 style={styles.title}>📊 Analytics</h1>
+                <h1 style={styles.title}> Analytics</h1>
 
                 {/* Stats */}
                 {analytics && (
