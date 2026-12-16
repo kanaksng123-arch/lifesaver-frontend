@@ -82,11 +82,11 @@ export default function Dashboard() {
                 {/* Header */}
                 <div style={styles.header}>
                     <div>
-                        <h1 style={styles.greeting}>Good {getTimeOfDay()}, {user?.name} 👋</h1>
+                        <h1 style={styles.greeting}>Good {getTimeOfDay()}, {user?.name}</h1>
                         <p style={styles.subGreeting}>
                             {criticalCount > 0
-                                ? `⚠️ You have ${criticalCount} critical task${criticalCount > 1 ? 's' : ''} due soon`
-                                : '✅ No critical tasks right now'}
+                                ? `You have ${criticalCount} critical task${criticalCount > 1 ? 's' : ''} due soon`
+                                : 'No critical tasks right now'}
                         </p>
                     </div>
                     <Link to="/tasks" style={styles.addBtn}>+ Add Task</Link>
@@ -122,7 +122,7 @@ export default function Dashboard() {
 
                         {tasks.length === 0 ? (
                             <div style={styles.empty}>
-                                No pending tasks 🎉 <Link to="/tasks" style={styles.link}>Add one</Link>
+                                No pending tasks. <Link to="/tasks" style={styles.link}>Add one</Link>
                             </div>
                         ) : (
                             tasks.slice(0, 5).map(task => {
@@ -138,8 +138,8 @@ export default function Dashboard() {
                             background: urgencyBg[u],
                             color: urgencyColor[u]
                         }}>{u}</span>
-                                                <span style={styles.metaText}>🕐 {timeLeft(task.deadline)}</span>
-                                                <span style={styles.metaText}>🏷 {task.category}</span>
+                                                <span style={styles.metaText}>{timeLeft(task.deadline)}</span>
+                                                <span style={styles.metaText}>{task.category}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -150,7 +150,7 @@ export default function Dashboard() {
 
                     {/* AI Panel */}
                     <div style={styles.aiPanel}>
-                        <h2 style={styles.sectionTitle}>✨ AI Assistant</h2>
+                        <h2 style={styles.sectionTitle}>AI Assistant</h2>
 
                         <div style={styles.energyRow}>
                             <span style={styles.energyLabel}>Your energy level:</span>
@@ -164,7 +164,7 @@ export default function Dashboard() {
                                             ...(energyLevel === l ? styles.energyActive : {}),
                                         }}
                                     >
-                                        {l === 1 ? '😴 Low' : l === 2 ? '😊 Medium' : '🚀 High'}
+                                        {l === 1 ? 'Low' : l === 2 ? 'Medium' : 'High'}
                                     </button>
                                 ))}
                             </div>
@@ -172,19 +172,19 @@ export default function Dashboard() {
 
                         <div style={styles.aiBtns}>
                             <button style={styles.aiBtn} onClick={() => aiAction('prioritize')}>
-                                📋 Prioritize my tasks
+                                Prioritize my tasks
                             </button>
                             <button style={styles.aiBtn} onClick={() => aiAction('now')}>
-                                ▶️ What to do right now?
+                                What to do right now?
                             </button>
                             <button style={styles.aiBtn} onClick={() => aiAction('plan')}>
-                                📅 Build my day plan
+                                Build my day plan
                             </button>
                         </div>
 
                         <div style={styles.aiOutput}>
                             {aiLoading ? (
-                                <div style={styles.aiLoading}>⏳ Gemini is thinking...</div>
+                                <div style={styles.aiLoading}>Gemini is thinking...</div>
                             ) : aiResult ? (
                                 <pre style={styles.aiText}>{aiResult}</pre>
                             ) : (
