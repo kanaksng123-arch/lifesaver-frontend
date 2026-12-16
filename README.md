@@ -6,6 +6,8 @@ Live: https://lifesaver-frontend-gamma.vercel.app
 
 Backend repo: https://github.com/kanaksng123-arch/lifesaver
 
+> The backend runs on Render's free tier, so the first sign-in or data request after a period of inactivity can take about 50 seconds.
+
 ## What's in it
 
 - Login/register
