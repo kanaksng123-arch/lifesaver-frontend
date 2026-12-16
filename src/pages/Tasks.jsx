@@ -75,7 +75,7 @@ export default function Tasks() {
         <div style={styles.page}>
             <div style={styles.container}>
                 <div style={styles.header}>
-                    <h1 style={styles.title}>✅ Tasks</h1>
+                    <h1 style={styles.title}> Tasks</h1>
                     <button style={styles.addBtn} onClick={() => setShowForm(!showForm)}>
                         {showForm ? 'Cancel' : '+ New Task'}
                     </button>
@@ -159,9 +159,9 @@ export default function Tasks() {
                                     </div>
                                     <div style={styles.taskMeta}>
                                         <span style={{ ...styles.badge, background: urgencyBg[u], color: urgencyColor[u] }}>{u}</span>
-                                        <span style={styles.metaText}>🕐 {timeLeft(task.deadline)}</span>
-                                        <span style={styles.metaText}>🏷 {task.category}</span>
-                                        <span style={styles.metaText}>⚑ {task.priority}</span>
+                                        <span style={styles.metaText}> {timeLeft(task.deadline)}</span>
+                                        <span style={styles.metaText}> {task.category}</span>
+                                        <span style={styles.metaText}> {task.priority}</span>
                                     </div>
                                     {task.notes && <div style={styles.notes}>{task.notes}</div>}
                                 </div>
@@ -170,7 +170,7 @@ export default function Tasks() {
                                         {task.done ? '↩' : '✓'}
                                     </button>
                                     <button style={{ ...styles.iconBtn, color: '#ef4444' }} onClick={() => deleteTask(task.id)} title="Delete">
-                                        🗑
+                                        
                                     </button>
                                 </div>
                             </div>
